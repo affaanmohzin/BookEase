@@ -1,0 +1,2 @@
+</main><footer class="py-4"><div class="container d-md-flex justify-content-between align-items-center"><div class="fw-bold mb-2 mb-md-0"><i class="bi bi-tools me-2"></i>BookEase Auto Care <span class="fw-normal small text-white-50">— Drive better. Book easier.</span></div><div class="small text-white-50">&copy; <?= date('Y') ?> BookEase. All rights reserved.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script></body></html>
